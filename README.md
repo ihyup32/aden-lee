@@ -1,4 +1,4 @@
-# Aden Lee · Backend Developer
+# 이진협 · Backend Developer
 
 > 대용량 트래픽 플랫폼을 설계·운영하고, 장애의 원인을 끝까지 추적하는 20년 차 개발자
 
